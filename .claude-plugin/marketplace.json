@@ -1,0 +1,26 @@
+{
+  "name": "mirko-claude-plugins",
+  "description": "Test marketplace: Claude skills bundled with their MCP connections, installable in one step.",
+  "owner": {
+    "name": "Mirkomilboy Sadirov",
+    "url": "https://github.com/Mirkomilboy"
+  },
+  "plugins": [
+    {
+      "name": "figma-starter",
+      "source": "./plugins/figma-starter",
+      "description": "Create new Figma Design, FigJam or Slides files from Claude. Bundles the Figma MCP server.",
+      "version": "1.0.0",
+      "category": "design",
+      "keywords": ["figma", "design", "figjam", "mcp"]
+    },
+    {
+      "name": "engineering-standup",
+      "source": "./plugins/engineering-standup",
+      "description": "Generate a daily standup (yesterday / today / blockers) from GitHub and Linear activity or your own notes. Bundles the GitHub and Linear MCP servers.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "keywords": ["standup", "engineering", "github", "linear", "mcp"]
+    }
+  ]
+}

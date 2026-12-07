@@ -1,0 +1,12 @@
+{
+  "name": "engineering-standup",
+  "version": "1.0.0",
+  "description": "Generate a daily standup (yesterday / today / blockers) from GitHub and Linear activity or your own notes. Bundles the GitHub and Linear MCP servers.",
+  "author": {
+    "name": "Mirkomilboy Sadirov",
+    "url": "https://github.com/Mirkomilboy"
+  },
+  "homepage": "https://github.com/Mirkomilboy/skills_plugin",
+  "repository": "https://github.com/Mirkomilboy/skills_plugin",
+  "keywords": ["standup", "engineering", "mcp"]
+}

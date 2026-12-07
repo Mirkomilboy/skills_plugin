@@ -1,0 +1,12 @@
+{
+  "name": "figma-starter",
+  "version": "1.0.0",
+  "description": "Create new Figma Design, FigJam or Slides files from Claude. Bundles the Figma MCP server.",
+  "author": {
+    "name": "Mirkomilboy Sadirov",
+    "url": "https://github.com/Mirkomilboy"
+  },
+  "homepage": "https://github.com/Mirkomilboy/skills_plugin",
+  "repository": "https://github.com/Mirkomilboy/skills_plugin",
+  "keywords": ["figma", "design", "mcp"]
+}
